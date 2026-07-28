@@ -8,9 +8,9 @@ class Simulation{
         std::vector<Particle> particles;
         std::vector<Wall> walls;
 
-        const float GRAVITY         = 200.0f;
-        const float PARTICLE_RADIUS = 4.f;
-        const float RESTITUTION     = 0.5f;
+        const float GRAVITY         = 400.0f;
+        const float PARTICLE_RADIUS = 6.f;
+        const float RESTITUTION     = 0.8f;
 
         // --- Flat grid ---
         // Cell size = 2 * PARTICLE_RADIUS = collision distance.
@@ -19,7 +19,7 @@ class Simulation{
         // from actually leaving).
         static constexpr float WORLD_W    = 1600.0f;
         static constexpr float WORLD_H    = 1000.0f;
-        static constexpr float CELL_SIZE  = 5.0f;   // = 2 * PARTICLE_RADIUS
+        static constexpr float CELL_SIZE  = 2.0f;   // = 2 * PARTICLE_RADIUS
         static constexpr int   GRID_W     = int(WORLD_W / CELL_SIZE); // 320
         static constexpr int   GRID_H     = int(WORLD_H / CELL_SIZE); // 200
         static constexpr int   GRID_CELLS = GRID_W * GRID_H;

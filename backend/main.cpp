@@ -51,12 +51,8 @@ int main() {
         float dt = std::chrono::duration<float>(now - prev).count();
         prev = now;
 
-        // Clamp huge gaps (first frame, debugger pause, etc.) so a big
-        // dt doesn't send particles across the world in one step.
-        // if (dt > 0.05f) dt = 0.05f;
-
         auto t0 = clk::now();
-        sim.update(dt);
+        sim.update(1./60.);
         physicsMsSum += std::chrono::duration<double, std::milli>(
                             clk::now() - t0).count();
         dtSum += dt;
