@@ -5,7 +5,7 @@
 #include <thread>
 #include <vector>
 
-#include "simulation.h"
+#include "./cuda/headers/SimulationGPU.h"
 #include "websocket_server.h"
 
 using clk = std::chrono::steady_clock;
@@ -30,7 +30,7 @@ static std::vector<uint8_t> buildMessage(uint8_t type,
 }
 
 int main() {
-    Simulation sim;
+    SimulationGPU sim;
     WebSocketServer server(9002);
 
     server.setInitialPayload(buildMessage(MSG_WALLS, sim.walls));

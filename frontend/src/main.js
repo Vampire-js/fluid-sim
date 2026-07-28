@@ -55,7 +55,7 @@ class Point {
     this.y = y
     this.vx = vx
     this.vy = vy
-    this.rad = 3
+    this.rad = 5
   }
   draw() {
     c.fillStyle = "#ffffff"

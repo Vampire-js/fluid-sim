@@ -1,9 +1,11 @@
 cmake_minimum_required(VERSION 3.16)
-project(fluid_sim_backend CXX)
+project(fluid_sim_backend LANGUAGES CXX CUDA)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-
+set(CMAKE_CUDA_STANDARD 17)
+set(CMAKE_CUDA_STANDARD_REQUIRED ON)
+set(CMAKE_CUDA_ARCHITECTURES 89)
 # --- Dependencies -----------------------------------------------------------
 # websocketpp is header-only. Install with:
 #   Debian/Ubuntu: sudo apt install libwebsocketpp-dev libasio-dev
@@ -17,7 +19,8 @@ find_package(Threads REQUIRED)
 add_executable(fluid_sim
     main.cpp
     simulation.cpp
-    websocker_server.cpp   # rename to websocket_server.cpp when convenient
+    websocker_server.cpp
+    cuda/SimulationGPU.cu
 )
 
 target_include_directories(fluid_sim PRIVATE
