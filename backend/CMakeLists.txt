@@ -21,7 +21,11 @@ add_executable(fluid_sim
     simulation.cpp
     websocker_server.cpp
     cuda/SimulationGPU.cu
+    cuda/kernels/integrate.cu
+    cuda/kernels/wall.cu
 )
+
+set_target_properties(fluid_sim PROPERTIES CUDA_SEPARABLE_COMPILATION ON)
 
 target_include_directories(fluid_sim PRIVATE
     ${WEBSOCKETPP_INCLUDE_DIR}
