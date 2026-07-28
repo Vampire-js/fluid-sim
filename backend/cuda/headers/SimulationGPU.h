@@ -9,8 +9,8 @@ class SimulationGPU{
         std::vector<Wall> walls;
 
         // const float GRAVITY         = 400.0f;
-        // const float PARTICLE_RADIUS = 6.f;
-        // const float RESTITUTION     = 0.8f;
+        const float PARTICLE_RADIUS = 6.f;
+        const float RESTITUTION     = 0.8f;
 
 
         // static constexpr float WORLD_W    = 1600.0f;
