@@ -12,7 +12,7 @@ SimulationGPU::SimulationGPU()
     Particle p = {0, 0, 0, 0};
     int offset = 5;
     for (int i = 400; i <= 900; i += offset) {
-        for (int j = -200; j <= 800; j += offset) {
+        for (int j = -12000; j <= 800; j += offset) {
             p = {(float)i, (float)j, ((std::rand() % 200) - 100) * 0.5f, std::sin((float)std::rand())};
             particles.push_back(p);
         }

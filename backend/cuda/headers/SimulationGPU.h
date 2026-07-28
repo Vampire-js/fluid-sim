@@ -13,12 +13,12 @@ class SimulationGPU{
         const float RESTITUTION     = 0.8f;
 
 
-        // static constexpr float WORLD_W    = 1600.0f;
-        // static constexpr float WORLD_H    = 1000.0f;
-        // static constexpr float CELL_SIZE  = 2.0f;   
-        // static constexpr int   GRID_W     = int(WORLD_W / CELL_SIZE); 
-        // static constexpr int   GRID_H     = int(WORLD_H / CELL_SIZE); 
-        // static constexpr int   GRID_CELLS = GRID_W * GRID_H;
+        static constexpr float WORLD_W    = 1600.0f;
+        static constexpr float WORLD_H    = 1000.0f;
+        static constexpr float CELL_SIZE  = 2.0f;   
+        static constexpr int   GRID_W     = int(WORLD_W / CELL_SIZE); 
+        static constexpr int   GRID_H     = int(WORLD_H / CELL_SIZE); 
+        static constexpr int   GRID_CELLS = GRID_W * GRID_H;
 
         SimulationGPU();
         ~SimulationGPU();
